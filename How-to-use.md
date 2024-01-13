@@ -1,0 +1,18 @@
+1. Type dcaspt2_input_generator on the terminal to start the GUI
+2. Drag and drop the output of DIRAC or the output of the sum_dirac_dfcoef command into the window.
+> [!NOTE] 
+>  - A table is generated in ascending energy order with one row corresponding to one MO.
+>  - By default, the MO assignment is selected to generate inputs for the 8-spinor 4 or 3-electron CASPT2 calculation.
+>  - An IVO input file is automatically created in \$HOME/.dcapst2_input_generator/active.ivo.inp
+>    - each time the user changes the settings in the following steps, it is automatically updated as well.
+3. Left click to select MO, right click to select which type of space to assign the selected MO to. Multiple MOs can also be selected by left-clicking and dragging.
+4. Enter inputs such as totsym and selectroot.
+  - Please refer to https://github.com/RQC-HU/dirac_caspt2/blob/main/README.md#input-file for the meaning of each setting field.
+> [!Important]
+> Each input field is checked to see if it is a valid input when the focus is removed from the input field.  
+> If it is an invalid input, it is automatically converted to a valid value that is as close as possible to the invalid input.
+5. After completing the configuration, select File→Save input file and save as to create an input file for CASCI/CASPT2 or RASCI/RASPT2.
+
+The following video is an example of the above procedure.
+
+https://github.com/RQC-HU/dcaspt2_input_generator/assets/103017367/f598669f-7547-4892-95ec-fb0d41e664d5
