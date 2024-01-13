@@ -1,4 +1,5 @@
 1. Type dcaspt2_input_generator on the terminal to start the GUI
+  - If you are using Windows, you can start the GUI by typing python -m dcaspt2_input_generator
 2. Drag and drop the output of DIRAC or the output of the sum_dirac_dfcoef command into the window.
 > [!NOTE] 
 >  - A table is generated in ascending energy order with one row corresponding to one MO.
