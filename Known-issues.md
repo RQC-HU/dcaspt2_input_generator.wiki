@@ -1,0 +1,2 @@
+- Cannot run this program with error "qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found." with X11 environment.
+  - This is not a problem with the program itself, but is caused by the fact that some of the libraries on which the qt5 library on which this program depends cannot be installed via pip. See https://github.com/RQC-HU/dcaspt2_input_generator/issues/42 for details.
