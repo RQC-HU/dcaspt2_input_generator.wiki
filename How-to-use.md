@@ -16,7 +16,7 @@
 > Each input field is checked to see if it is a valid input when the focus is removed from the input field.  
 > If it is an invalid input, it is automatically converted to a valid value that is as close as possible to the invalid input.
 5. After completing the configuration, select File→Save input file and save as to create an input file for CASCI/CASPT2 or RASCI/RASPT2.
-  - You can also launch the input saving dialog by pressing ctlr + s shortcut.
+    - You can also launch the input saving dialog by pressing ctlr + s shortcut.
 
 The following video is an example of the above procedure.
 
