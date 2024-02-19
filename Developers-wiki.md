@@ -12,4 +12,4 @@
     ```bash
     cd dcaspt2_input_generator && pip install -e .[dev]
     ```
-1. dcaspt2_input_generator will start using the cloned local source code when started with the above steps!
+1. Following the above steps, dcaspt2_input_generator will start using the local source code you cloned!
