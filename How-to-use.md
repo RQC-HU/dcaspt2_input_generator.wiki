@@ -1,3 +1,9 @@
+This video is an example of the following procedure.
+
+https://github.com/RQC-HU/dcaspt2_input_generator/assets/103017367/f598669f-7547-4892-95ec-fb0d41e664d5
+
+## Step-by-step instructions on how to use dcapst2_input_generator
+
 1. Type dcaspt2_input_generator on the terminal to start the GUI
   - If you are using Windows, you can start the GUI by typing python -m dcaspt2_input_generator or dcapst2_input_generator.bat or dcapst2_input_generator.exe
 2. Drag and drop the output of DIRAC or the output of the sum_dirac_dfcoef command into the window.
@@ -17,7 +23,3 @@
 > If it is an invalid input, it is automatically converted to a valid value that is as close as possible to the invalid input.
 5. After completing the configuration, select File→Save input file and save as to create an input file for CASCI/CASPT2 or RASCI/RASPT2.
     - You can also launch the input saving dialog by pressing ctlr + s shortcut.
-
-The following video is an example of the above procedure.
-
-https://github.com/RQC-HU/dcaspt2_input_generator/assets/103017367/f598669f-7547-4892-95ec-fb0d41e664d5
