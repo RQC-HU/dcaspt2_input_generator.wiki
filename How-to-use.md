@@ -1,4 +1,4 @@
-This video is an example of the following procedure.
+This video is an example of how to use this tool.
 
 https://github.com/RQC-HU/dcaspt2_input_generator/assets/103017367/f598669f-7547-4892-95ec-fb0d41e664d5
 
